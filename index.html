@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimousse — Jouets en bois pour petits curieux</title>
+<meta name="description" content="Une sélection de jouets en bois pour faire de la musique, jouer au vétérinaire ou s’occuper de son premier potager.">
+<link rel="preload" href="fonts/Fraunces_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="images/accueil.png" as="image">
+<link rel="icon" href="fleur.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="boutique.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="studio" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  1.45 1.45 1.45 0 -0.34"/>
+</filter>
+<symbol id="logo" viewBox="0 0 261 54">
+<g stroke="currentColor" stroke-width="10.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 38V16v11c0-15 18-16 18-3v14-11c1-15 18-16 18-3v14M57 18v20M72 38V16v11c0-15 18-16 18-3v14-11c1-15 18-16 18-3v14"/>
+<ellipse cx="132" cy="27.5" rx="11.3" ry="11.8"/>
+<path d="M156 16v13c0 14 20 14 20-1V16v22"/>
+<path stroke-width="8.6" d="M205 18c-6-4-18-3-18 4 0 7 19 4 19 11 0 7-14 8-20 4M231 18c-6-4-18-3-18 4 0 7 19 4 19 11 0 7-14 8-20 4"/>
+<path stroke-width="8" d="M257 36c-7 7-21 2-20-9 0-13 18-16 20-2l-18 3"/>
+</g>
+<circle fill="#ee7959" cx="57" cy="6" r="6"/>
+<path stroke="#ee7959" d="M119 46q13 10 26 0" fill="none" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8.6C2 3 8.5 1 12 6c3.5-5 10-3 10 2.6C22 15 12 21 12 21Z"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.9"/><path d="m16.5 16.5 5.2 5.2"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4.6 7.3h14.8l1.2 12.5q.1 1.8-1.6 1.8H5q-1.7 0-1.6-1.8L4.6 7.3Z"/><path d="M8.4 9.5V6a3.6 3.6 0 0 1 7.2 0v3.5"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M3 7.8h18v4H3zM4.6 12v9.3h14.8V12M12 7.5V21M12 7.6C10 0 4 1 5.2 5q.7 2.6 6.8 2.6C14 0 20 1 18.8 5q-.7 2.6-6.8 2.6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h15"/></symbol>
+<symbol id="spark" viewBox="0 0 32 24"><path d="M12 2c1 7 2 9 9 10-7 1-8 3-9 10-1-7-2-9-9-10 7-1 8-3 9-10Z" fill="currentColor" stroke="none"/><path d="M25 2v7m-3.5-3.5h7"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#collection">Aller aux jouets</a>
+<button class="promo" data-do="gift"><svg class="icon"><use href="#spark"/></svg> Trouvez le cadeau idéal pour Noël <svg class="icon"><use href="#spark"/></svg></button>
+<header>
+<div class="bar wrap">
+<button class="ico mobile" aria-label="Menu" data-do="menu"><svg class="icon"><use href="#menu"/></svg></button>
+<a class="logo" href="./" aria-label="Mimousse, accueil"><svg aria-hidden="true" viewBox="0 0 261 54"><use href="#logo"/></svg></a>
+<nav aria-label="Boutique">
+<div class="all"><button aria-expanded="false" aria-controls="categories" data-do="dropdown">Nos jouets <svg class="icon" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div id="categories" hidden>
+<button data-cat="tout">Tous les jouets</button>
+<button data-cat="cube">Cubes d’activités</button>
+<button data-cat="table">Tables d’activités</button>
+<button data-cat="imitation">Coffrets d’imitation</button>
+</div></div>
+<button data-cat="eveil">Jeux d’éveil</button>
+<button data-cat="imitation">Jeux d’imitation</button>
+<button class="gift-link" data-do="gift"><svg class="icon"><use href="#gift"/></svg>Idées cadeaux</button>
+</nav>
+<div class="tools">
+<button class="ico" data-do="search" aria-label="Rechercher"><svg class="icon"><use href="#search"/></svg></button>
+<button class="ico" data-do="favorites" aria-label="Mes favoris"><svg class="icon"><use href="#heart"/></svg><span id="likeCount" class="count" hidden></span></button>
+<button class="ico" data-do="cart" aria-label="Mon panier"><svg class="icon"><use href="#bag"/></svg><span id="bagCount" class="count">0</span></button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="titre">
+<div class="scene"><img src="images/accueil.png" alt="Une enfant joue avec les carottes de la table d’activités en bois." fetchpriority="high">
+<svg class="sun" aria-hidden="true" viewBox="0 0 134 132" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#fff9ea" stroke-width="4.3">
+<path d="M65 20q-1-7 1-15M89 25l9-13M105 41l15-8M111 62q10 0 18-2M107 84l14 7M91 102l10 14M69 110l2 17M47 106l-8 14M29 90 14 99M21 68H4M27 46 12 38M43 28 34 14"/>
+<path d="M66 31C44 30 30 49 32 70s19 33 37 31c22-2 34-19 31-39-2-19-16-30-34-31Z"/>
+<path d="M54 57v6M76 56v6M52 76q14 15 29-3"/></g></svg>
+<button class="hot" data-id="table" aria-label="Voir la table d’activités"><svg class="icon"><use href="#plus"/></svg></button>
+</div>
+<div class="copy">
+<h1 id="titre">Petites mains,<br>grands <span>rêves.<svg class="underline" aria-hidden="true" viewBox="0 0 220 21" preserveAspectRatio="none"><path fill="#ed7452" d="M3 15Q94-6 210 7q13 3 4 5Q120 7 6 20q-10-1-3-5Z"/></svg></span></h1>
+<p>Des jouets en bois pour explorer, imaginer<br class="desk"> et grandir à son rythme.</p>
+<button class="primary" data-cat="tout">Découvrir les jouets</button>
+</div>
+<div class="wave"></div>
+</section>
+<section class="wrap collection" id="collection" aria-labelledby="selection">
+<div class="section-top">
+<h2 id="selection" tabindex="-1"><span>Nos coups de cœur</span>
+<svg class="scribble" aria-hidden="true" viewBox="0 0 58 51"><path d="M20 45C13 34-1 13 9 9c8-4 14 9 15 14C28 9 44-1 49 7 57 21 28 39 16 47" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+</h2>
+<button class="link" id="showall" data-cat="tout">Voir tous les jouets</button>
+</div>
+<div id="filters" hidden></div>
+<div class="grid" id="shelf"></div>
+</section>
+<section class="feature wrap">
+<img src="images/chiot.webp" loading="lazy" alt="Le petit chien en peluche dans sa caisse en bois">
+<div><img class="flower" src="fleur.svg" alt="">
+<h2>Le docteur est là&nbsp;!</h2>
+<p>Un petit rhume ou une patte à soigner&nbsp;? Doudou attend sa consultation. On écoute son cœur, on lui brosse le poil et on lui donne un biscuit pour le féliciter.</p>
+<button class="primary" data-id="veterinaire">Découvrir le coffret vétérinaire</button>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<a class="logo" href="./" aria-label="Accueil Mimousse"><svg viewBox="0 0 261 54"><use href="#logo"/></svg></a>
+<button data-cat="tout">Tous les jouets</button><button data-do="gift">Idées cadeaux</button><button data-do="favorites">Mes favoris</button><button data-do="cart">Mon panier</button>
+</div><small class="wrap">Maquette privée · Tarifs indicatifs · Aucune vente en ligne</small></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div id="inside"></div></dialog>
+</body></html>
